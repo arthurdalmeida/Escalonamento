@@ -1,0 +1,16 @@
+
+# Executaveis
+scheduler
+*.exe
+*.o
+
+# Relatorios gerados
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor
+.vscode/
