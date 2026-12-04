@@ -26,11 +26,11 @@ Algoritmo de escalonamento preemptivo com prioridade dinâmica, que seleciona a 
 ## Visualização do escalonamento
 
 <p align="center">
-  <img src="images/gantt.png" alt="Gráfico de Gantt comparando RM e EDF" width="950">
-</p>
-
-<p align="center">
-  <em>Comparação entre os algoritmos RM e EDF durante uma simulação de 35 unidades de tempo.</em>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/gantt-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="images/gantt-light.svg">
+    <img alt="Comparação entre RM e EDF" src="images/gantt-light.svg" width="950">
+  </picture>
 </p>
 
 O gráfico é gerado automaticamente a partir dos relatórios de execução, utilizando Python e Matplotlib.
